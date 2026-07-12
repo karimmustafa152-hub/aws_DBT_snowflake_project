@@ -1,0 +1,26 @@
+aws_snowflake_project:
+  outputs:
+    dev:
+      account: bg04388.eu-central-2.aws
+      database: airbnb
+      password: kemokemo123456Q
+      role: accountadmin
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: karimmustafa
+      warehouse: sales_wh
+  target: dev
+# dbt_trs:
+#   outputs:
+#     dev:
+#       account: bg04388.eu_central_2.aws
+#       database: sales_db
+#       password: kemokemo12345Q
+#       role: accountadmin
+#       schema: raw
+#       threads: 4
+#       type: snowflake
+#       user: karimmustafa
+#       warehouse: sales_wh
+#   target: dev
